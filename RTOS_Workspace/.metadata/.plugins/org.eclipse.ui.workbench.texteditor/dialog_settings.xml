@@ -3,6 +3,7 @@
 	<item key="hasShownOverlayPopupBefore" value="true"/>
 	<item key="replaceBarOpen" value="false"/>
 	<list key="searchhistory">
+		<item value="vApplicationIdleHook"/>
 		<item value="stack"/>
 		<item value="svc"/>
 		<item value="xPortPendSVHandler"/>
